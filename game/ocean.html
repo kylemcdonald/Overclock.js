@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Open ocean at sunset</title>
+  <link rel="icon" href="data:,">
+  <style>
+    body {margin:0;background:#1b1a24;color:white;font:15px/1.45 system-ui;overflow:hidden}
+    canvas {display:block;width:100vw;height:100vh;touch-action:none;cursor:grab}
+    canvas:active {cursor:grabbing}
+    output {position:absolute;left:20px;bottom:20px;background:#13202ccc;border-radius:6px;padding:8px 14px;pointer-events:none}
+    label {position:absolute;right:20px;top:20px;display:flex;align-items:center;gap:10px;background:#13202ccc;border-radius:6px;padding:8px 14px;user-select:none}
+    label input {width:180px;accent-color:#ffb35c}
+    label span {min-width:62px;text-align:right;font-variant-numeric:tabular-nums}
+    .hidden {display:none}
+  </style>
+</head>
+<body>
+  <canvas aria-label="Open ocean at sunset"></canvas>
+  <output>Raising the sea…</output>
+  <label title="Double-click to reset">Exposure <input type="range" min="-4" max="4" step="0.1" value="0"><span></span></label>
+  <script type="module" src="./ocean.js"></script>
+</body>
+</html>
